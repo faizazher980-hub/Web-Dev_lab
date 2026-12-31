@@ -1,0 +1,74 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Header */
+.header {
+    background: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header nav {
+    display: flex;
+    gap: 20px;
+}
+
+.header a, .footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Main */
+.main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px;
+    flex-wrap: wrap;
+}
+
+.info {
+    width: 300px;
+}
+
+.profile img {
+    width: 250px;
+    border-radius: 50%;
+}
+
+/* Button */
+button {
+    background: black;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+}
+
+/* Footer */
+.footer {
+    background: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    .header, .footer, .main {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
